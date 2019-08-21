@@ -4,7 +4,7 @@
 
 ## categories
 - Game design
-- Fun
+- Fun 💩
 - Innovation
 - Theme
 - Graphics
