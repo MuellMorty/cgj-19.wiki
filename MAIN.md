@@ -13,3 +13,7 @@
 - 2d
 - perma death
 - past death progress
+
+## ???
+- generated dungeon
+- stationary areas with waves
