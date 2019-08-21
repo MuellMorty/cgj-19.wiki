@@ -16,6 +16,8 @@
 - inverse magicka game mechanic
   - apply different elements/debuffs on enemy for combos and additional effects
 
+- draw a rune onto the screen when finishing monsters/when casting a ult
+
 ## game style
 - top down twin stick
 - 2d
