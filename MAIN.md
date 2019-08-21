@@ -2,6 +2,14 @@
 - to have fun
 - experiment with game mechanics
 
+## categories
+- Game design
+- Fun
+- Innovation
+- Theme
+- Graphics
+- Audio
+
 # What should be in the game ? (brainstorming)
 
 ## game mechanics
