@@ -11,3 +11,5 @@
 ## game style
 - top down twin stick
 - 2d
+- perma death
+- past death progress
